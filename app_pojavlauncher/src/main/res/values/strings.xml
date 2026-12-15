@@ -588,7 +588,7 @@
     <string name="cxw_bedrock_not_installed">Not installed on this device yet</string>
     <string name="cxw_bedrock_play">Play</string>
     <string name="cxw_bedrock_store">View on Google Play</string>
-    <string name="cxw_page_rust_body">CxW Rust System is CoCo X Who\'s native Rust voxel game - one native program with no JVM. On desktop it is embedded directly in CxW Launcher and also available standalone. On Android, play Minecraft: Java Edition in CxW Launcher, and download the CxW Rust System desktop build below for your PC or Mac.</string>
+    <string name="cxw_page_rust_body">CxW Rust System is CoCo X Who\'s native Rust voxel game - one native program with no JVM. On desktop, CxW Launcher downloads the official engine in its Installation tab, prepares the game files once, and then plays. There is no Android build yet: on this device play Minecraft: Java Edition here, and download a desktop build below for your PC or Mac.</string>
     <string name="cxw_page_rust_btn">Download from GitHub</string>
     <string name="cxw_page_dungeons2_body">Minecraft Dungeons II cannot be launched from CxW Launcher. Install and play it through its official store page.</string>
     <string name="cxw_page_dungeons_body">Minecraft Dungeons cannot be launched from CxW Launcher. Install and play it through its official store page.</string>
@@ -666,7 +666,7 @@
     <string name="cxw_rust_loading">Loading releases…</string>
     <string name="cxw_rust_error">Could not load releases (check your internet connection).</string>
     <string name="cxw_rust_system_heading">CxW Rust System - Desktop builds (Windows, Linux, macOS)</string>
-    <string name="cxw_rust_android_note">CxW Rust System runs natively on Windows, Linux, and macOS - standalone, or embedded in CxW Launcher on desktop. There is no Android build of the Rust system yet; on this device use the Java Edition page in the same CxW Launcher. Desktop builds are fetched live from the official CxW-Rust-System GitHub releases.</string>
+    <string name="cxw_rust_android_note">CxW Rust System runs natively on Windows, Linux, and macOS. On desktop, open the CxW Rust System page in CxW Launcher, install the official release from its Installation tab, and press Play. The desktop builds below are fetched live from the official CxW-Rust-System GitHub releases.</string>
     <string name="cxw_settings_general">General</string>
     <string name="cxw_settings_updates">Updates</string>
     <string name="cxw_general_advanced">Advanced</string>

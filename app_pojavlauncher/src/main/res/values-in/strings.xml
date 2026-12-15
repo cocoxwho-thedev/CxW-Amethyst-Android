@@ -490,7 +490,7 @@
     <string name="cxw_bedrock_not_installed">Belum terpasang di perangkat ini</string>
     <string name="cxw_bedrock_play">Mainkan</string>
     <string name="cxw_bedrock_store">Lihat di Google Play</string>
-    <string name="cxw_page_rust_body">CxW Rust System adalah game voxel Rust native dari CoCo X Who - satu program native tanpa JVM. Di desktop ia tertanam langsung di CxW Launcher dan juga tersedia standalone. Di Android, mainkan Minecraft: Java Edition di CxW Launcher, dan unduh build desktop CxW Rust System di bawah ini untuk PC atau Mac kamu.</string>
+    <string name="cxw_page_rust_body">CxW Rust System adalah game voxel Rust native dari CoCo X Who - satu program native tanpa JVM. Di desktop, CxW Launcher mengunduh engine resminya lewat tab Installation, menyiapkan file game sekali saja, lalu memainkannya. Belum ada build Android: di perangkat ini mainkan Minecraft: Java Edition di sini, dan unduh build desktop di bawah ini untuk PC atau Mac kamu.</string>
     <string name="cxw_page_rust_btn">Unduh dari GitHub</string>
     <string name="cxw_page_dungeons2_body">Minecraft Dungeons II tidak bisa diluncurkan dari CxW Launcher. Pasang dan mainkan lewat halaman store resminya.</string>
     <string name="cxw_page_dungeons_body">Minecraft Dungeons tidak bisa diluncurkan dari CxW Launcher. Pasang dan mainkan lewat halaman store resminya.</string>
@@ -568,7 +568,7 @@
     <string name="cxw_rust_loading">Memuat rilis…</string>
     <string name="cxw_rust_error">Rilis gagal dimuat (periksa koneksi internet).</string>
     <string name="cxw_rust_system_heading">CxW Rust System - Build desktop (Windows, Linux, macOS)</string>
-    <string name="cxw_rust_android_note">CxW Rust System berjalan native di Windows, Linux, dan macOS - standalone, atau tertanam di CxW Launcher desktop. Belum ada build Android untuk Rust system; di perangkat ini gunakan halaman Java Edition di CxW Launcher yang sama. Build desktop diambil langsung dari rilis resmi GitHub CxW-Rust-System.</string>
+    <string name="cxw_rust_android_note">CxW Rust System berjalan native di Windows, Linux, dan macOS. Di desktop, buka halaman CxW Rust System di CxW Launcher, pasang rilis resminya lewat tab Installation, lalu tekan Play. Build desktop di bawah ini diambil langsung dari rilis resmi GitHub CxW-Rust-System.</string>
     <string name="cxw_settings_general">Umum</string>
     <string name="cxw_settings_updates">Pembaruan</string>
     <string name="cxw_general_advanced">Lanjutan</string>

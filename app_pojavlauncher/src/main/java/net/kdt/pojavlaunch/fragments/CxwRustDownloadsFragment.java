@@ -31,27 +31,40 @@ import java.util.List;
 import java.util.Map;
 
 /**
- * CxW Rust System page on Android. The Rust system itself is a native
- * desktop program (embedded in CxW Launcher on desktop and available
- * standalone from its own repository); this page fetches its official
- * desktop builds (Windows/Linux/macOS) live from the CxW-Rust-System
- * GitHub releases so they can be downloaded to a PC/Mac. On Android,
- * Java Edition is played through CxW Launcher instead.
+ * CxW Rust System page on Android, laid out like the desktop page: the
+ * status text explains there is no Android build yet, and the Installation
+ * section lists the official desktop builds (Windows/Linux/macOS) fetched
+ * live from the canonical CxW-Rust-System GitHub releases so they can be
+ * downloaded to a PC/Mac. On desktop CxW Launcher installs the same release
+ * from its own Installation tab; on Android, Java Edition is played through
+ * CxW Launcher instead.
  */
 public class CxwRustDownloadsFragment extends Fragment {
     public static final String TAG = "CXW_RUST_DOWNLOADS";
     private static final String SYSTEM_RELEASES_API =
-            "https://api.github.com/repos/kurcaciyaha33-dot/CxW-Rust-System/releases/latest";
+            "https://api.github.com/repos/cocoxwho-thedev/CxW-Rust-System/releases/latest";
     private static final Handler MAIN = new Handler(Looper.getMainLooper());
 
+    // Release asset tokens, as in the desktop launcher's release selection.
     private static final Map<String, String> PLATFORM_LABELS = new LinkedHashMap<>();
     static {
-        PLATFORM_LABELS.put("-windows-x64.zip", "Windows x64");
-        PLATFORM_LABELS.put("-windows-arm64.zip", "Windows ARM64");
-        PLATFORM_LABELS.put("-linux-x86_64.zip", "Linux x86_64");
-        PLATFORM_LABELS.put("-linux-arm64.zip", "Linux ARM64");
-        PLATFORM_LABELS.put("-macos-x86_64.zip", "macOS (Intel)");
-        PLATFORM_LABELS.put("-macos-arm64.zip", "macOS (Apple Silicon)");
+        PLATFORM_LABELS.put("windows-x64", "Windows x64");
+        PLATFORM_LABELS.put("windows-arm64", "Windows ARM64");
+        PLATFORM_LABELS.put("linux-x86_64", "Linux x86_64");
+        PLATFORM_LABELS.put("linux-arm64", "Linux ARM64");
+        PLATFORM_LABELS.put("macos-x86_64", "macOS (Intel)");
+        PLATFORM_LABELS.put("macos-arm64", "macOS (Apple Silicon)");
+    }
+
+    /**
+     * True for {@code CxW-Rust-System-<token>.zip} and the newer
+     * {@code CxW-Rust-System-<token>-mc<version>.zip} naming, mirroring the
+     * desktop launcher's asset selection.
+     */
+    private static boolean matchesPlatform(String assetName, String token) {
+        String base = "CxW-Rust-System-" + token;
+        return assetName.equals(base + ".zip")
+                || (assetName.startsWith(base + "-mc") && assetName.endsWith(".zip"));
     }
 
     private LinearLayout buttonsLayout;
@@ -90,7 +103,7 @@ public class CxwRustDownloadsFragment extends Fragment {
                             JSONObject asset = assets.optJSONObject(i);
                             if (asset == null) continue;
                             String name = asset.optString("name");
-                            if (name.endsWith(platform.getKey())) {
+                            if (matchesPlatform(name, platform.getKey())) {
                                 rows.add(new String[]{platform.getValue(),
                                         asset.optString("browser_download_url")});
                                 break;

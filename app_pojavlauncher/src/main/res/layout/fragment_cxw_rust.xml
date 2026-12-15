@@ -1,8 +1,9 @@
 <?xml version="1.0" encoding="utf-8"?>
-<!-- CxW Rust System page: desktop builds (Windows/Linux/macOS) fetched live
-     from the official CxW-Rust-System GitHub releases. The Rust system is
-     embedded natively in CxW Launcher on desktop; Android plays Java
-     Edition through the same launcher. -->
+<!-- CxW Rust System page, laid out like the desktop page: Play status card
+     plus an Installation section listing the official desktop builds
+     (Windows/Linux/macOS) fetched live from the CxW-Rust-System GitHub
+     releases. There is no Android build of the Rust system yet; Android
+     plays Java Edition through the same launcher. -->
 <ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
     android:layout_width="match_parent"
     android:layout_height="match_parent"
@@ -12,11 +13,14 @@
     <LinearLayout
         android:layout_width="match_parent"
         android:layout_height="wrap_content"
-        android:orientation="vertical">
+        android:background="@drawable/cxw_card"
+        android:orientation="vertical"
+        android:padding="20dp">
 
         <ImageView
             android:layout_width="match_parent"
             android:layout_height="180dp"
+            android:layout_marginBottom="16dp"
             android:contentDescription="@string/cxw_nav_rust"
             android:scaleType="centerCrop"
             android:src="@drawable/cxw_slide_rust" />
@@ -25,14 +29,13 @@
             style="@style/TextAppearance.CxW.Heading"
             android:layout_width="wrap_content"
             android:layout_height="wrap_content"
-            android:layout_marginTop="16dp"
             android:text="@string/cxw_nav_rust" />
 
         <TextView
             style="@style/TextAppearance.CxW.Subtle"
             android:layout_width="match_parent"
             android:layout_height="wrap_content"
-            android:layout_marginTop="10dp"
+            android:layout_marginTop="12dp"
             android:text="@string/cxw_page_rust_body" />
 
         <TextView
